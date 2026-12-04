@@ -3,302 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Precious Tree</title>
+<title>S.T.E.M. Stories: Singapore family histories by Raymond Goh, the Tomb Whisperer</title>
+<meta name="description" content="Family histories from Singapore's old Chinese burial grounds, told from inscriptions, newspapers and family photographs by Raymond Goh, the Tomb Whisperer. Companion to the S.T.E.M. blog at tombs.bukitbrown.org.">
+<meta name="author" content="Raymond Goh">
+<link rel="canonical" href="https://stories.bukitbrown.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="S.T.E.M. Stories">
+<meta property="og:title" content="S.T.E.M. Stories">
+<meta property="og:description" content="Singapore family histories told from inscriptions, newspapers and family photographs by Raymond Goh, the Tomb Whisperer.">
+<meta property="og:url" content="https://stories.bukitbrown.org/">
+<meta property="og:image" content="https://stories.bukitbrown.org/img/plaque.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "S.T.E.M. Stories", "url": "https://stories.bukitbrown.org/", "inLanguage": "en", "description": "Singapore family histories by Raymond Goh, the Tomb Whisperer.", "author": {"@type": "Person", "name": "Raymond Goh", "alternateName": "The Tomb Whisperer", "url": "https://tombs.bukitbrown.org/"}, "hasPart": [{"@type": "Article", "headline": "The Precious Tree 寶樹", "url": "https://stories.bukitbrown.org/precious-tree/"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Spectral:ital,wght@0,400;0,600;1,400&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Spectral:wght@400;600&family=Noto+Serif+TC:wght@900&display=swap" rel="stylesheet">
 <style>
-/* VOICE  occasion, hushed: a family album, tender and exact
-   IDEA   the 1913 wedding card and the Kusu donor plaque: red characters on white marble
-   PICTURE the Kusu temple wall with the Chias' plaque, full bleed; later a family tree of 寶樹
-   COLOUR white marble ground, cinnabar red #a3141e leading, jade #2c6a58 support, ink #1d1a18; night #15110f
-   TYPE   Fraunces display + Spectral text + Noto Serif TC for the Chinese
-   LAYOUT hero photo full width, title in a red panel on its lower left; chapters as album spreads, text beside picture; stack under 760px */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--ink:light-dark(#1d1a18,#efe9e4);--soft:light-dark(#5b5450,#b9b0a9);--red:light-dark(#a3141e,#e0575d);--jade:light-dark(#2c6a58,#7fc2ac);--wash:light-dark(#f6efed,#221a17);--rule:light-dark(#e3d8d4,#3a2f2a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15110f);--ink:light-dark(#1d1a18,#efe9e4);--soft:light-dark(#5b5450,#b9b0a9);--red:light-dark(#a3141e,#e0575d);--wash:light-dark(#f6efed,#221a17);--rule:light-dark(#e3d8d4,#3a2f2a)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Spectral,Georgia,serif;overflow-x:clip}
-img{max-width:100%;display:block}
-a{color:var(--red)}
-.zh{font-family:"Noto Serif TC","Songti TC",serif}
-.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
-.hero{position:relative;background:#cfdfe2}
-.hero img{width:100%;height:min(78svh,760px);object-fit:cover;object-position:70% 60%}
-.card{position:absolute;left:max(4vw,16px);bottom:max(4vw,16px);max-width:520px;background:var(--red);color:#fff;padding:clamp(20px,3vw,34px);box-shadow:0 10px 30px rgba(0,0,0,.18)}
-.card h1{font:700 clamp(34px,5vw,54px)/1.04 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
-.card h1 .zh{display:block;font-weight:900;font-size:.62em;letter-spacing:.2em;margin-bottom:6px;opacity:.95}
-.card p{margin:0;font-size:17px;line-height:1.5}
-.caption{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.45}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
-nav .wrap{display:flex;gap:6px 18px;flex-wrap:wrap;padding-block:12px;font-size:15px}
-nav a{text-decoration:none;color:var(--ink)}
-nav a:hover{color:var(--red)}
-.lede{padding-block:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.lede p{font-size:19px;margin:0 0 14px}
-.plaque{background:var(--wash);padding:14px}
-h2{font:700 clamp(30px,4vw,44px)/1.06 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
-.years{font:600 15px/1.2 Spectral,serif;color:var(--red);margin:0 0 18px}
-.ch{border-top:1px solid var(--rule);padding-block:clamp(36px,5vw,72px)}
-.ch .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:start}
-.ch.flip .grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
-.ch.flip .text{order:2}
-.ch p{margin:0 0 15px;max-width:66ch}
-figure{margin:0}
-.side{position:sticky;top:76px;display:grid;gap:22px}
-.quote{border-left:4px solid var(--red);padding:4px 0 4px 18px;margin:22px 0;font-style:italic;font-size:19px}
-.big{font:900 clamp(64px,10vw,120px)/1 "Noto Serif TC",serif;color:var(--red);margin:0}
-.band{background:var(--red);color:#fff;padding-block:clamp(36px,5vw,64px)}
-.band h2{color:#fff}
-.band p{max-width:70ch}
-.tl{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:0}
-.tl li{display:grid;grid-template-columns:4.2em 1.6em minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.22);align-items:baseline}
-.tl b{font:700 18px Fraunces,serif;white-space:nowrap}
-.up{color:#bff0d6}.down{color:#ffd0c8}
-.tree{display:grid;gap:18px;margin-top:22px}
-.gen{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;align-items:start}
-.gen>span{font:600 14px Spectral,serif;color:var(--soft);padding-top:12px}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-.p{border:1px solid var(--rule);border-top:3px solid var(--jade);background:var(--bg);padding:9px 12px;font-size:15px;line-height:1.35;flex:1 1 200px}
-.p.main{border-top-color:var(--red);background:var(--wash)}
-.p strong{display:block;font:600 16px Spectral,serif}
-.p em{color:var(--soft);font-style:normal;font-size:14px}
-.src{font-size:15px;color:var(--soft)}
-.src li{margin-bottom:6px}
-footer{border-top:1px solid var(--rule);padding-block:28px;font-size:14px;color:var(--soft)}
-@media(max-width:760px){
- .hero img{height:56svh}
- .card{position:static;max-width:none;box-shadow:none}
- .lede,.ch .grid,.ch.flip .grid{grid-template-columns:minmax(0,1fr)}
- .ch.flip .text{order:0}
- .side{position:static}
- .gen{grid-template-columns:minmax(0,1fr)}
- .gen>span{padding-top:0}
-}
-@media print{
- @page{size:A5;margin:14mm}
- nav{display:none}
- body{font-size:11pt}
- .hero img{height:auto}
- .card{position:static;box-shadow:none}
- .ch,.band,.familytree{break-before:page}
- .side{position:static}
- .band{background:none;color:#000}.band h2{color:#000}.up,.down{color:#000}
- a{color:#000;text-decoration:none}
-}
-@media(prefers-reduced-motion:no-preference){.card{animation:rise .9s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
-
-.infobox{border:1px solid var(--rule);background:var(--wash);font-size:15px;line-height:1.4}
-.infobox h3{margin:0;padding:10px 14px;background:var(--red);color:#fff;font:700 18px Fraunces,serif;text-align:center}
-.infobox h3 .zh{display:block;font-size:22px;letter-spacing:.15em}
-.infobox img{width:100%}
-.infobox dl{margin:0;padding:6px 14px 12px;display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:7px 10px}
-.infobox dt{font-weight:600;color:var(--soft)}
-.infobox dd{margin:0}
-.note{border:1px solid var(--rule);border-left:4px solid var(--jade);background:var(--wash);padding:14px 18px;margin:20px 0;font-size:16px;max-width:66ch}
-.note b{display:block;font:600 15px Spectral,serif;color:var(--jade);margin-bottom:4px}
-sup a{text-decoration:none;font-size:12px;padding:0 1px}
-.refs{font-size:15px;color:var(--soft);padding-left:1.6em}
-.refs li{margin-bottom:5px}
-.lead{font-size:19px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Spectral,Georgia,serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--red);color:#fff;padding:clamp(36px,6vw,72px) 0}
+h1{font:700 clamp(36px,6vw,58px)/1.04 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
+h1 span{display:block;font:900 .5em "Noto Serif TC",serif;letter-spacing:.2em;margin-bottom:8px}
+header p{margin:0;max-width:60ch;font-size:19px}
+main{padding:clamp(32px,5vw,56px) 0}
+h2{font:700 26px Fraunces,Georgia,serif;margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--rule);background:var(--wash)}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.card div{padding:14px 16px 18px}
+.card h3{font:700 22px Fraunces,Georgia,serif;margin:0 0 6px;color:var(--red)}
+.card p{margin:0;font-size:16px}
+.card:hover h3{text-decoration:underline}
+footer{border-top:1px solid var(--rule);padding:24px 0;font-size:14px;color:var(--soft)}
+footer a{color:var(--red)}
 </style>
 </head>
 <body>
-
-<header class="hero">
-<img src="img/kusu.jpg" alt="Donor plaques at the Tua Pek Kong temple, Kusu Island, with the small marble plaque of Mr and Mrs Chia Cheng Hoe at the right">
-<div class="card">
-<h1><span class="zh">寶樹</span>The Precious Tree</h1>
-<p>Chia Cheng Hoe 謝清和, his gift to the temple on Kusu Island in 1923, and the family behind it.</p>
+<header><div class="wrap">
+<h1><span>新加坡墓碑銘集录</span>S.T.E.M. Stories</h1>
+<p>Family histories from Singapore's old Chinese burial grounds, told from inscriptions, newspapers and family photographs by Raymond Goh, the Tomb Whisperer.</p>
+</div></header>
+<main><div class="wrap">
+<h2>Stories</h2>
+<div class="cards">
+<a class="card" href="precious-tree/">
+<img src="img/plaque.jpg" alt="Marble plaque: Extended by Mr and Mrs Chia Cheng Hoe, 1st Oct. 1923">
+<div><h3>The Precious Tree 寶樹</h3><p>Chia Cheng Hoe 謝清和, his gift to the temple on Kusu Island in 1923, and the family behind it.</p></div>
+</a>
 </div>
-</header>
-
-<nav aria-label="Sections"><div class="wrap">
-<a href="#kusu">A prayer at Kusu</a><a href="#early">Early life</a><a href="#marriages">Marriages</a><a href="#career">Career and community</a><a href="#losses">Losses</a><a href="#ici">Later life</a><a href="#family">Family</a><a href="#refs">References</a>
-</div></nav>
-
-<main>
-<section class="wrap lede">
-<div>
-<p class="lead">On 1 October 1923 <b>Chia Cheng Hoe</b> 謝清和 and his wife paid for an extension to the Tua Pek Kong temple on Kusu Island, where worshippers have long asked for health, children and good fortune, and returned with gifts when their prayers were answered. Their small marble plaque is still there.<sup><a href="#r10">10</a></sup> Chia Cheng Hoe (born 1880s; died after 1952) was the eldest son of the trader Chia Peck Koon 謝百錕. In the 1920s he hired out lorries, lent money to contractors and was President of the United Chinese Musical Association; he later served Imperial Chemical Industries (Malaya) Ltd for 22 years, retiring as chief storekeeper in 1952.<sup><a href="#r28">28</a></sup></p>
-<p>Through his aunt and his half-sister the family was linked by marriage to two of the best-known Straits Chinese families of the time: that of the revenue farmer Cheang Hong Lim, and that of the auctioneer Cheong Koon Seng, after whom Koon Seng Road is named.<sup><a href="#r21">21</a></sup></p>
-</div>
-<aside class="infobox">
-<h3><span class="zh">謝清和</span>Chia Cheng Hoe</h3>
-<img src="img/award.jpg" alt="Chia Cheng Hoe receiving his long service award, 1952">
-<dl>
-<dt>Also spelled</dt><dd>Chia Cheng Ho</dd>
-<dt>Born</dt><dd>1880s, Singapore</dd>
-<dt>Died</dt><dd>after April 1952</dd>
-<dt>Parents</dt><dd>Chia Peck Koon 謝百錕 (d. 1897); Yeo Gin Neo 楊銀娘 (c.1866–1909)</dd>
-<dt>Spouses</dt><dd>Chan Sian Hay 曾善霞 (c.1885–1914); Chan Say Ghim (c.1898–1974), m. 1917</dd>
-<dt>Children</dt><dd>Willie, Annie, Nellie; Charlie, Walter, Lilly, Peggy</dd>
-<dt>Relatives</dt><dd>Chia Cheng Jin (brother); Cheong Koon Seng (brother-in-law); Cheang Jim Chuan (cousin's husband)</dd>
-<dt>Known for</dt><dd>Kusu temple extension, 1923</dd>
-</dl>
-</aside>
-</section>
-
-<section id="kusu" class="ch"><div class="wrap grid">
-<div class="text">
-<h2>A prayer at Kusu</h2>
-<p class="years">1 October 1923</p>
-<p>Kusu Island 龜嶼, Turtle Island, lies south of Singapore's harbour. Its shrine of Tua Pek Kong, the temple 福山宮, was rebuilt in 1909, and the names of the donors are cut in red characters on a large marble stone beside its steps. Worshippers come to ask for health, children and good fortune, and those whose prayers are answered come back to give thanks. Some leave gifts to the temple. One board inside, presented by 南興琴行 in the winter month of 己酉, the year of the rebuilding (1909), carries the four characters <span class="zh">有求必應</span>: "every prayer is answered".</p>
-<p>At the end of the 1909 stone, set into the wall, is a smaller block of white marble:</p>
-<p class="quote">Extended by Mr &amp; Mrs Chia Cheng Hoe, 1st Oct. 1923.</p>
-<p>Down its side, in Chinese, is <span class="zh">謝清和偕妻增建</span>, "built as an addition by Chia Cheng Hoe together with his wife", with a date in the year 癸亥. In the Chinese calendar 1 October 1923 was the 21st day of the 8th month of 癸亥.<sup><a href="#r10">10</a></sup></p>
-<p>The plaque does not say what the couple had asked for. The records around it give the setting. In July 1923 they had sailed to Java on a health trip, and on 14 September Chia Cheng Hoe's letter about the journey appeared in <i>The Straits Times</i>.<sup><a href="#r9">9</a></sup> Seventeen days later comes the date on the plaque. On 18 September 1924, a little under a year afterwards, a daughter was born to Mr and Mrs Chia Cheng Hoe at No. 15 Everton Road.<sup><a href="#r32">32</a></sup></p>
-<div class="note"><b>Tomb Whisperer's note</b>The Chinese name on the plaque is written exactly as on the family's wedding invitation of 1913, 謝清和, which confirms that the donor is the same Chia Cheng Hoe. The word used is 增建, "to build in addition": the couple did not simply donate money, they added to the temple itself.</div>
-<figure style="margin-top:18px"><img src="img/kusu1950.jpg" alt="Old photograph of the Kusu temple: a two-storey pavilion with curved roof ridges and stairs, a large tree and a wooden hut beside it"><figcaption class="caption">The Tua Pek Kong temple on Kusu Island, in a photograph dated 一九五〇年四月八日 (8 April 1950), twenty-seven years after the Chias' extension. Photographed at the temple by Raymond Goh.</figcaption></figure>
-</div>
-<aside class="side">
-<figure class="plaque"><img src="img/plaque.jpg" alt="Marble plaque: Extended by Mr and Mrs Chia Cheng Hoe, 1st Oct. 1923, 謝清和偕妻增建"><figcaption class="caption">The plaque at 福山宮, Kusu Island. Photo: Raymond Goh.</figcaption></figure>
-<figure><img src="img/plaque1945.jpg" alt="Black wooden board with gilded characters 有求必應"><figcaption class="caption">有求必應 ("every prayer is answered"), a board presented to the temple by 南興琴行, dated 己酉年冬月吉日 (winter 1909). Photo: Raymond Goh.</figcaption></figure>
-</aside>
-</div></section>
-
-<section id="early" class="ch"><div class="wrap grid">
-<div class="text">
-<h2>Early life and family</h2>
-<p class="years">1850s – 1909</p>
-<p>The Chia 謝 family traced its origin to Shitang 石塘 in Fujian and, like every Chia family, used the hall name 寶樹, the Precious Tree. The name comes from Xie An of the Eastern Jin, who asked his nephews what sort of sons a family should hope for; the young Xie Xuan replied that they should be like orchids and jade trees growing by the steps of the house.</p>
-<p>Chia Cheng Hoe's grandmother was a Madam Yeo 楊, who died about 1901. Her daughter, Chia Gin Tee (c.1857–1937), married Chan Cheng Wah, and her son, Chia Peck Koon, went into trade. Peck Koon was a partner with Khoo Teck Him, Khoo Soo Cheow and Khoo Seong Hwa in Sin Ho Hin &amp; Co. at No. 30 South Canal Road, until the partnership was dissolved on 1 February 1897.<sup><a href="#r2">2</a></sup> He died the same year.</p>
-<p>Peck Koon had two wives. His elder daughter, Chye Hay Neo 再霞, born about 1880, was the child of one; with the other, Yeo Gin Neo, born about 1866, he had Cheng Hoe, a daughter Chye Hoon Neo 再雲, and a younger son, Chia Cheng Jin, born about 1889.</p>
-<p>Cheng Jin was educated at Raffles Institution. In the Chamber of Commerce examination of 1907 he came first of those who satisfied the examiners in English,<sup><a href="#r3">3</a></sup> and in 1909 he passed the first-year examination of the Singapore normal class for teachers.<sup><a href="#r4">4</a></sup> Their mother died on 9 August 1909, aged 43. The brothers, then living at No. 35 Chin Chew Street, thanked "their many friends for their kind attendance at the funeral of their beloved mother" in <i>The Straits Times</i>.<sup><a href="#r1">1</a></sup></p>
-<p>The family's marriages linked it to wealth and standing. Aunt Gin Tee's daughter, Chan Kim Hong Neo 曾金鳳娘, married Cheang Jim Chuan 章壬全, son of the revenue farmer Cheang Hong Lim; a descendant remembers the family's mansion on Pasir Panjang Road, named "Palm Beach".<sup><a href="#r31">31</a></sup> The half-sister Chye Hay Neo married Cheong Koon Seng 鍾坤成 (1880–1934), who went from the Anglo-Chinese School into the auctioneers Powell &amp; Co.; their son Cheong Hock Chye was born in 1900.<sup><a href="#r20">20</a></sup></p>
-</div>
-<aside class="side">
-<p class="big">寶樹</p>
-<p class="caption">Poh Soo, the Precious Tree: the hall name of the Chia 謝 clan, which the family also gave to its house on River Valley Road.</p>
-<figure><img src="img/gintee.jpg" alt="Elderly Nyonya lady seated, in a long embroidered baju and batik sarong" style="max-width:320px"><figcaption class="caption">Chia Gin Tee (c.1857–1937), Mrs Chan Cheng Wah, aunt of Chia Cheng Hoe and mother-in-law of Cheang Jim Chuan. Courtesy of Baba Eng Thai.</figcaption></figure>
-</aside>
-</div></section>
-
-<section id="marriages" class="ch flip"><div class="wrap grid">
-<div class="text">
-<h2>Marriages</h2>
-<p class="years">1913 – 1917</p>
-<p>By 1913 the brothers' house was No. 97 River Valley Road, which they called 寶樹 (Chop Poh Soo) after the hall name. There, on 15 January 1913, they gave a dinner for the wedding of their sister Chye Hoon Neo the next day.<sup><a href="#r6">6</a></sup> The invitation reads, in English, "on the occasion of the marriage of his younger sister", and in Chinese, <span class="zh">初十日為小妹于歸</span>: "on the tenth, little sister goes home" to her husband's family.</p>
-<div class="note"><b>Tomb Whisperer's note</b>The copy that survives was printed for Chia Cheng Hoe and corrected by hand: "Hoe" is struck out for "Jin", and "younger" for "elder". The same cards served both brothers. To Cheng Jin the bride was an elder sister, which places her between the two brothers in age.</div>
-<p>Cheng Hoe's first wife, Chan Sian Hay 曾善霞, daughter of Madam Lim Yew Gek, died on 19 January 1914, aged 29, leaving a son, Willie, and two daughters, Annie and Nellie. Her mother remained in his household and helped raise the children until her own death in March 1926.<sup><a href="#r13">13</a></sup> His half-sister Chye Hay Neo died at No. 631 North Bridge Road on 16 May 1916.<sup><a href="#r7">7</a></sup></p>
-<p>On 21 November 1917 "Mr. Chia Cheng Ho, eldest son of the late Mr. and Mrs. Chia Peck Koon" married Miss Chan Say Gim, eldest daughter of Mr and Mrs Chan Kian Watt.<sup><a href="#r8">8</a></sup></p>
-</div>
-<aside class="side">
-<figure><img src="img/invite.jpg" alt="1913 wedding dinner invitation in Chinese and English, corrected by hand from Hoe to Jin and younger to elder sister"><figcaption class="caption">Invitation to dinner at (Chop Poh Soo) No. 97 River Valley Road, 15 January 1913, corrected by hand for Chia Cheng Jin. Margaret Ryan and National Library Board, Singapore, 2009.</figcaption></figure>
-</aside>
-</div></section>
-
-<section id="career" class="ch"><div class="wrap grid">
-<div class="text">
-<h2>Career and community</h2>
-<p class="years">1913 – 1931</p>
-<p>The two brothers made their careers in different ways. Cheng Jin became a Pitman shorthand writer: in May 1913, as honorary secretary and treasurer of the Singapore Shorthand Writers' Association, he was admitted to the Incorporated Phonographic Society of London.<sup><a href="#r5">5</a></sup> He worked for the company secretaries Chan Sze Onn &amp; Co. and by 1925 had his own firm, Chia Cheng Jin &amp; Co., in Raffles Chambers.<sup><a href="#r12">12</a></sup></p>
-<p>Cheng Hoe was with the Singapore Agency Company in 1926.<sup><a href="#r13">13</a></sup> He owned lorries that he let out for hire, including for contract work at the Naval Base, and lent money to the contractors Ban Lee &amp; Co.; in 1928 he sued the firm's manager in the Supreme Court for $2,372 lent on I.O.U.s.<sup><a href="#r14">14</a></sup> In July 1923, after a health trip to Java, he wrote to <i>The Straits Times</i> about Dutch immigration officers at Batavia who would not accept his Straits Settlements passport without a local resident to vouch for him; the editor supported his complaint.<sup><a href="#r9">9</a></sup></p>
-<p>Both brothers supported the Singapore Chinese Girls' School. On 24 June 1925 a committee met at Cheng Jin's office to stage the Cantonese opera "Sai Ho Wee Chai" for the school's building fund,<sup><a href="#r12">12</a></sup> and at the performance on 17 July Cheng Hoe presented a gold medal and an embroidered silk scroll.<sup><a href="#r11">11</a></sup> As a vice-president of the United Chinese Musical Association he gave another gold medal at its play <i>Nyai Saminah and Ahmad Marican</i> at the New World in 1929, again for the school,<sup><a href="#r15">15</a></sup> and he was re-elected the Association's president in January 1931.<sup><a href="#r17">17</a></sup></p>
-<p>Their brother-in-law Cheong Koon Seng founded the auctioneers Cheong Koon Seng &amp; Co. with Ong Hong Guan, built the Theatre Royal on North Bridge Road with his brother Koon Hong, and became a Justice of the Peace, a Municipal Commissioner and president of the Chinese Swimming Club. He lived at Valleyside, No. 299 River Valley Road, on the same road as the Chias. After his death in 1934, Lorong E East Coast in Katong was renamed Koon Seng Road.<sup><a href="#r21">21</a></sup></p>
-</div>
-<aside class="side">
-<figure><img src="img/opera.jpg" alt="1925 advertisement for the Cantonese opera Sai Ho Wee Chai, ending: Mr Chia Cheng Hoe will present a Gold Medal"><figcaption class="caption">Advertisement for the opera in aid of the Singapore Chinese Girls' School Building Fund. <i>Malaya Tribune</i>, 13 July 1925. Courtesy of the National Library Board, Singapore.</figcaption></figure>
-<figure><img src="img/koonseng1916.jpg" alt="Studio portrait of Cheong Koon Seng standing between a carved table and a chair, in a dark suit and bow tie"><figcaption class="caption">Cheong Koon Seng (1880–1934), husband of Chia Chye Hay Neo, in a studio portrait by Low Fong &amp; Co., Singapore, 1916. Courtesy of Felicia Lim.</figcaption></figure>
-</aside>
-</div></section>
-
-
-
-<section id="losses" class="band"><div class="wrap">
-<h2>Losses</h2>
-<p class="years" style="color:#ffd9d4">1926 – 1946</p>
-<p>Madam Lim Yew Gek died at the family's home, No. 13 Martin Lane, on 6 March 1926.<sup><a href="#r13">13</a></sup> Chia Cheng Jin died at No. 17 Kim Yam Road on 12 June 1931, aged 42, leaving a widow, a son and daughters.<sup><a href="#r18">18</a></sup> Cheong Koon Seng died in 1934, Chia Gin Tee in 1937 aged 80,<sup><a href="#r22">22</a></sup> and Cheang Jim Chuan in 1940.<sup><a href="#r31">31</a></sup> During the Japanese occupation, in October 1943, Cheng Hoe's second son Charlie announced his engagement to Maggie Wee, only daughter of the late Wee Chin Hock, with the wedding set for "Oct. 25, 2603" in the Japanese calendar.<sup><a href="#r23">23</a></sup> On 14 February 1946 his son-in-law Ang Kay Guan, Annie's husband, died aged 39.<sup><a href="#r24">24</a></sup></p>
-<ul class="tl">
-<li><b>1897</b><span class="down">▼</span><span>Sin Ho Hin &amp; Co. dissolved; Chia Peck Koon dies</span></li>
-<li><b>1907</b><span class="up">▲</span><span>Cheng Jin first in English, Chamber of Commerce examination</span></li>
-<li><b>1909</b><span class="down">▼</span><span>Yeo Gin Neo dies, aged 43</span></li>
-<li><b>1913</b><span class="up">▲</span><span>Chye Hoon Neo's wedding at 寶樹, River Valley Road</span></li>
-<li><b>1914</b><span class="down">▼</span><span>Chan Sian Hay dies, aged 29</span></li>
-<li><b>1916</b><span class="down">▼</span><span>Chye Hay Neo, Mrs Cheong Koon Seng, dies</span></li>
-<li><b>1917</b><span class="up">▲</span><span>Cheng Hoe marries Chan Say Gim</span></li>
-<li><b>1923</b><span class="up">▲</span><span>The Kusu extension</span></li>
-<li><b>1925</b><span class="up">▲</span><span>Chia Cheng Jin &amp; Co. in Raffles Chambers; gold medal for the girls' school</span></li>
-<li><b>1931</b><span class="down">▼</span><span>Chia Cheng Jin dies, aged 42</span></li>
-<li><b>1946</b><span class="down">▼</span><span>Ang Kay Guan dies, aged 39</span></li>
-<li><b>1952</b><span class="up">▲</span><span>Long service award; retirement dinner</span></li>
-</ul>
-</div></section>
-
-<section id="ici" class="ch"><div class="wrap">
-<h2>Later life</h2>
-<p class="years">1930 – 1952</p>
-<p>About 1930 Chia Cheng Hoe joined Imperial Chemical Industries (Malaya) Ltd as a storekeeper. In March 1952, as chief storekeeper, he received the company's long service award, a wrist watch, from Mr R. C. Todhunter, an overseas director, after 21 years' service.<sup><a href="#r27">27</a></sup> In April the staff gave a dinner at the Chinese Swimming Club "to their oldest staff member, Mr. Chia Cheng Hoe, Chief Storekeeper, on the occasion of his retirement after 22 years' service". Mrs Chia Cheng Hoe and his daughter Miss L. Chia sat at his table.<sup><a href="#r28">28</a></sup></p>
-<figure style="margin-top:22px"><img src="img/dinner.jpg" alt="Group photograph at the retirement dinner, Chinese Swimming Club, April 1952"><figcaption class="caption">Retirement dinner at the Chinese Swimming Club. Seated from left: Miss L. Chia, Mr V. A. Chelliah, Mrs H. T. Benny, Mr Chia Cheng Hoe, Mrs L. M. de Souza, Mr G. S. Ferguson, Mr H. T. Benny, Mrs Tan Eng Guan, Mrs Chia Cheng Hoe, Mr Leong Yee Soo. <i>Singapore Standard</i>, 29 April 1952. Courtesy of the National Library Board, Singapore.</figcaption></figure>
-<p style="margin-top:22px">His children married into other Straits families. Annie married Ang Kay Guan, nephew of Tan Cheng Watt, on 28 March 1929;<sup><a href="#r16">16</a></sup> Nellie became engaged to Ong Hock Poh, second son of Ong Kiam Guan, in 1933;<sup><a href="#r19">19</a></sup> Willie to Lilian Ho, eldest daughter of Ho Kim Seng, in 1947;<sup><a href="#r25">25</a></sup> and Peggy to Pennie Chan Thye Pin in 1950.<sup><a href="#r26">26</a></sup></p>
-<p>The date of his death is not yet known. Chan Say Ghim died on 20 June 1974, aged 76, at No. 48 Joo Chiat Avenue, survived by sons Willie, Charlie and Walter, daughters Nellie, Lilly and Peggy, and grandchildren and great-grandchildren.<sup><a href="#r29">29</a></sup> Charlie Chia Swee Kim died on 29 June 1988, aged 67, survived by three sons, two daughters and ten grandchildren.<sup><a href="#r30">30</a></sup></p>
-</div></section>
-
-<section id="family" class="ch familytree"><div class="wrap">
-<h2>Family</h2>
-<p class="years">Four generations</p>
-<div class="tree">
-<div class="gen"><span>First generation</span><div class="row">
-<div class="p main"><strong>Madam Yeo 楊</strong><em>d. about 1901</em></div>
-</div></div>
-<div class="gen"><span>Her children</span><div class="row">
-<div class="p main"><strong>Chia Peck Koon 謝百錕</strong><em>d. 1897 · partner, Sin Ho Hin &amp; Co. · m. (1) a wife whose name is not known, (2) Yeo Gin Neo 楊銀娘, c.1866–1909</em></div>
-<div class="p"><strong>Chia Gin Tee</strong><em>c.1857–1937 · Mrs Chan Cheng Wah · daughter Chan Kim Hong Neo m. Cheang Jim Chuan, son of Cheang Hong Lim</em></div>
-</div></div>
-<div class="gen"><span>Peck Koon's children</span><div class="row">
-<div class="p"><strong>Chye Hay Neo 再霞</strong><em>c.1880–1916 · m. Cheong Koon Seng J.P. · children Cheong Hock Chye (b. 1900), Cheong Keong Ann</em></div>
-<div class="p main"><strong>Chia Cheng Hoe 謝清和</strong><em>m. (1) Chan Sian Hay 曾善霞, c.1885–1914; (2) Chan Say Ghim, c.1898–1974 · ICI c.1930–1952</em></div>
-<div class="p"><strong>Chye Hoon Neo 再雲</strong><em>married 16 January 1913</em></div>
-<div class="p"><strong>Chia Cheng Jin</strong><em>c.1889–1931 · shorthand writer, company secretary</em></div>
-</div></div>
-<div class="gen"><span>Grandchildren</span><div class="row">
-<div class="p"><strong>Of Chan Sian Hay</strong><em>Willie Chia Swee Hock (engaged 1947 to Lilian Ho) · Annie (m. Ang Kay Guan, 1929) · Nellie Chia Jit Neo (m. Ong Hock Poh, 1933)</em></div>
-<div class="p"><strong>Of Chan Say Ghim</strong><em>Charlie Chia Swee Kim (c.1921–1988, m. Maggie Wee Geok Choo) · Walter · Lilly · Peggy Chia Swee Gek (engaged 1950 to Pennie Chan Thye Pin)</em></div>
-<div class="p"><strong>Of Chia Cheng Jin</strong><em>Robert Chia Tuan Cheng · Lucy Chia Swee Neo · Rosie Chia Kim Lian Neo · Chia Yeow Mun · Chia Yeow Kheng</em></div>
-</div></div>
-</div>
-</div></section>
-
-<section id="refs" class="ch"><div class="wrap">
-<h2>References</h2>
-<ol class="refs">
-<li id="r1"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19090814-1.2.34"><i>The Straits Times</i>, 14 August 1909, p. 6</a>.</li>
-<li id="r2"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes18970309-1.2.35.2"><i>The Straits Times</i>, 9 March 1897, p. 2</a>. Notice of Sin Ho Hin &amp; Co.</li>
-<li id="r3"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/singfreepressb19080425-1.2.60"><i>Singapore Free Press</i>, 25 April 1908</a>. Raffles Institution prize-giving.</li>
-<li id="r4"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19090921-1.2.51"><i>The Straits Times</i>, 21 September 1909</a>. "Training of Local Teachers".</li>
-<li id="r5"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19130510-1.2.35"><i>The Straits Times</i>, 10 May 1913</a>.</li>
-<li id="r6">Wedding dinner invitation, 14 January 1913. Margaret Ryan and National Library Board, Singapore, 2009.</li>
-<li id="r7"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19160517-1.2.25"><i>The Straits Times</i>, 17 May 1916</a>.</li>
-<li id="r8"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/singfreepressb19171115-1.2.23"><i>Singapore Free Press</i>, 15 November 1917</a>; <i>Malaya Tribune</i>, 7 November 1917, p. 5.</li>
-<li id="r9"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19230914-1.2.87.1"><i>The Straits Times</i>, 14 September 1923, p. 10</a>. "Passport Protection".</li>
-<li id="r10">Donor plaque, 福山宮 (Tua Pek Kong temple), Kusu Island, 1 October 1923. Photographed by Raymond Goh.</li>
-<li id="r11"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19250713-1.2.23.2"><i>Malaya Tribune</i>, 13 July 1925, p. 5</a>.</li>
-<li id="r12"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19251114-1.2.74"><i>Malaya Tribune</i>, 14 November 1925</a>. Report of the special committee.</li>
-<li id="r13"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19260308-1.2.20"><i>Malaya Tribune</i>, 8 March 1926, p. 6</a>.</li>
-<li id="r14"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19280703-1.2.66"><i>Malaya Tribune</i>, 3 July 1928, p. 10</a>. "Supreme Court".</li>
-<li id="r15"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/malayansatpost19290309-1.2.47"><i>Malayan Saturday Post</i>, 9 March 1929</a>.</li>
-<li id="r16"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19290320-1.2.24"><i>Malaya Tribune</i>, 20 March 1929, p. 8</a>.</li>
-<li id="r17"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19310112-1.2.16"><i>The Straits Times</i>, 12 January 1931, p. 6</a>.</li>
-<li id="r18"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19310613-1.2.50"><i>Malaya Tribune</i>, 13 June 1931, p. 8</a>.</li>
-<li id="r19"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19330315-1.2.64"><i>Malaya Tribune</i>, 15 March 1933, p. 10</a>.</li>
-<li id="r20">Raymond Goh, <a href="https://tombs.bukitbrown.org/2019/03/cheong-koon-seng.html">Cheong Koon Seng 鍾坤成與夫人</a>, S.T.E.M.; <i>Malaya Tribune</i>, 20 March 1934.</li>
-<li id="r21">National Library Board, <a href="https://eresources.nlb.gov.sg/infopedia/articles/SIP_375_2004-12-27.html">"Koon Seng Road"</a>, Singapore Infopedia.</li>
-<li id="r22">Raymond Goh, <a href="https://tombs.bukitbrown.org/2020/05/mrs-chan-cheng-wah-nee-chia-gin-tee.html">Mrs Chan Cheng Wah nee Chia Gin Tee</a>, S.T.E.M.; <i>Malaya Tribune</i>, 8 February 1937, p. 12.</li>
-<li id="r23"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/syonantimes19431020-1.2.26.1"><i>Syonan Shimbun</i>, 20 October 1943, p. 2</a>.</li>
-<li id="r24"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19460214-1.2.4"><i>Malaya Tribune</i>, 14 February 1946, p. 4</a>.</li>
-<li id="r25"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19471007-1.2.50.1"><i>The Straits Times</i>, 7 October 1947, p. 6</a>.</li>
-<li id="r26"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19501002-1.2.70.1"><i>The Straits Times</i>, 2 October 1950, p. 6</a>.</li>
-<li id="r27"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19520308-1.2.45"><i>The Straits Times</i>, 8 March 1952</a>.</li>
-<li id="r28"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/singstandard19520429-1.2.131"><i>Singapore Standard</i>, 29 April 1952, p. 9</a>.</li>
-<li id="r29"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19740622-1.2.81"><i>The Straits Times</i>, 22 June 1974, p. 21</a>.</li>
-<li id="r30"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19880630-1.2.50.1"><i>The Straits Times</i>, 30 June 1988</a>.</li>
-<li id="r31">Raymond Goh, <a href="https://tombs.bukitbrown.org/2020/05/cheang-jim-chuan-and-chan-kim-hong-neo.html">Cheang Jim Chuan and Chan Kim Hong Neo 章壬全, 曾金鳳娘</a> and <a href="https://tombs.bukitbrown.org/2023/10/a-descendant-search-for-his-roots-in.html">A descendant's search for his roots in Bukit Brown</a>, S.T.E.M.</li>
-<li id="r32"><a href="https://eresources.nlb.gov.sg/newspapers/digitised/article/maltribune19240918-1.2.20"><i>Malaya Tribune</i>, 18 September 1924, p. 6</a>. Birth notice.</li>
-</ol>
-<p class="src" style="margin-top:18px"><b>See also:</b> the <a href="https://tombs.bukitbrown.org/search/label/Family%20-%20Chia%20Cheng%20Hoe">Chia Cheng Hoe family records</a> on S.T.E.M.</p>
-</div></section>
-</main>
-
-<footer><div class="wrap">Written by Raymond Goh, the Tomb Whisperer, from his research for S.T.E.M. 新加坡墓碑銘集录. Newspaper images courtesy of the National Library Board, Singapore.</div></footer>
+</div></main>
+<footer><div class="wrap">The full records are on <a href="https://tombs.bukitbrown.org/">S.T.E.M. Singapore Tombstones Epigraphic Materials</a>.</div></footer>
 </body>
 </html>
